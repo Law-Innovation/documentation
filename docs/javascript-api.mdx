@@ -194,20 +194,3 @@ window.consenter.banner.open({
 
 Dispatched on `document` once `window.consenter` is available — see
 [Waiting for the API](#waiting-for-the-api).
-
-## Deprecated
-
-Everything here keeps working but logs a console warning and will be removed in
-a future major release.
-
-- **`subscribe(callback, identifier[, purposeId])`** — the string-argument
-  forms. Use a selector instead: `subscribe(callback)` for the full record, or
-  `subscribe(callback, { serviceId, purposeIds })` for a service. The string
-  forms still return `"success"` instead of an unsubscribe function.
-- **`unsubscribe(identifier)`** — only removes string-identifier
-  subscriptions. Call the function returned by `subscribe` instead.
-- **`data-consenter-tpp-purpose-*` attributes** — the per-purpose flags on
-  [contextual consent](/contextual-consent) embeds
-  (`…-improve-the-service`, `…-marketing-analytics`, `…-customise-ads`).
-  List the purposes in a single `data-consenter-purpose-ids="id1,id2"`
-  attribute instead.
